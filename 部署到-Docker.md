@@ -20,7 +20,6 @@ services:
       - CLEWDR_COOKIE_ARRAY=[[COOKIE 1],[COOKIE 2]]  # Claude Cookie，可添加多个
       - CLEWDR_GEMINI_KEYS=[[GEMINI KEY 1],[GEMINI KEY 2]] # Gemini API 密钥，可添加多个
       - CLEWDR_MAX_RETRIES=10              # API 调用失败时的重试次数
-      - CLEWDR_PROXY=你的代理地址,例(http://127.0.0.1:7890) # 代理服务器地址（如需使用，如不需要则注释或者删除这个环境变量）
       - CLEWDR_CACHE_RESPONSE=0            # 缓存并发数，0 表示不启用缓存
     network_mode: host                     # 使用主机网络模式
     restart: unless-stopped                # 容器停止后自动重启
@@ -47,7 +46,6 @@ docker run -d \
   -e CLEWDR_COOKIE_ARRAY=[[COOKIE 1],[COOKIE 2]] \
   -e CLEWDR_GEMINI_KEYS=[[GEMINI KEY 1],[GEMINI KEY 2]] \
   -e CLEWDR_MAX_RETRIES=10 \
-  -e CLEWDR_PROXY="你的代理地址,例(http://127.0.0.1:7890)" \
   -e CLEWDR_CACHE_RESPONSE=0 \
   ghcr.io/xerxes-2/clewdr:latest
 ```
@@ -55,7 +53,6 @@ docker run -d \
 
 - **CLEWDR_ADMIN_PASSWORD / admin_password**: 前端管理界面的登录密码
 - **CLEWDR_PASSWORD / password**: API 访问密钥，用于API访问鉴权
-- **CLEWDR_PROXY / proxy**: 代理服务器地址，用于访问 Gemini API
 - **CLEWDR_MAX_RETRIES / max_retries**: API 调用失败时的重试次数
 - **CLEWDR_CACHE_RESPONSE / cache_response**: 缓存并发数，0 表示不启用缓存
 
@@ -66,6 +63,7 @@ docker run -d \
 ### 可选参数
 - **CLEWDR_IP / ip**: 监听地址，默认0.0.0.0（无需修改）
 - **CLEWDR_PORT / port**: 监听端口，默认8484（视情况修改）
+- **CLEWDR_PROXY / proxy**: 代理服务器地址，用于 API 端点访问
 
 ## 方式二：通过 TOML 文件配置（备选，有大量的Key需要轮询，需自行生成toml格式Key变量）
 
