@@ -1,6 +1,6 @@
 **ClewdR** 是一个高性能、功能丰富的 Claude 逆向代理实现，使用 Rust 语言完全重写，旨在克服原版 Clewd 修改版 的局限性。ClewdR 设计注重速度、可靠性和易用性，为用户提供与 Claude AI 模型交互的无缝体验，同时显著改善用户体验。
 
-## 创建空间
+# 创建空间
 
 1. 前往 [HF Space](https://hf.space) 点击右侧的 **New space** 创建一个空间
 
@@ -12,13 +12,13 @@
 
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-14-37_973.avif)
 
-## 上传 Dockerfile
+# 上传 Dockerfile
 
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-14-41_795.avif)
 
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-14-44_914.avif)
 
-## [下载 Dockerfile.huggingface](https://github.com/Xerxes-2/clewdr/blob/master/Dockerfile.huggingface)
+# [下载 Dockerfile.huggingface](https://github.com/Xerxes-2/clewdr/blob/master/Dockerfile.huggingface)
 
 手动重命名为`Dockerfile`并上传
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-14-48_851.avif)
@@ -30,7 +30,7 @@
 `LLM API Password` 为请求 API 的密码
 `Web Admin Password` 为前端管理密码
 
-## API 地址
+# API 地址
 
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-14-58_660.avif)
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-15-02_846.avif)
@@ -47,7 +47,7 @@ https://3v4pyve7-clewdr.hf.space/v1
 
 如果你不想每次重启都要手动加 cookie,请继续看下面的**自定义变量**
 
-## 自定义变量
+# 自定义变量
 
 ![](https://raw.githubusercontent.com/Goojoe/PicList/master/images/2025-04-26_15-15-05_524.avif)
 
@@ -109,6 +109,6 @@ clewdr_custom_prompt = ""
 clewdr_padtxt_len = 4000
 ```
 
-## 更新
+# 更新
 
 前往 Settings -> Factory rebuild 点击按钮即可
